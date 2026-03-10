@@ -1,0 +1,16 @@
+.card {
+  display: inline-block;
+  border-radius: 20px;
+  padding: 14px 20px;
+  background: #ffffff;
+  border: 1px solid #f0f0f0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.question {
+  font-size: 15px;
+  font-weight: 400;
+  color: #404040;
+  line-height: 1.6;
+  margin: 0;
+}
